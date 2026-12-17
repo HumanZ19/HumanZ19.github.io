@@ -732,6 +732,93 @@
       }
     },
     {
+      "id": "hem-team-manager",
+      "title": "HEM Team Manager",
+      "category": {
+        "fr": "Gestion d'équipes",
+        "en": "Team Management"
+      },
+      "description": {
+        "fr": "Application Django conçue et développée pendant la période Covid pour piloter à distance l'équipe IT de HEM : 21 techniciens et assistants répartis sur 12 campus dans 5 pays (Maroc, Tunisie, Turquie, Espagne, Portugal).",
+        "en": "Django application designed and built during the Covid period to remotely run HEM's IT team: 21 technicians and assistants spread across 12 campuses in 5 countries (Morocco, Tunisia, Turkey, Spain, Portugal)."
+      },
+      "technologies": [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "image": "images/projects/hem-team-manager.png",
+      "features": {
+        "fr": [
+          "Suivi des tâches par collaborateur et par campus",
+          "Planification des interventions",
+          "Coordination à distance multi-pays",
+          "Vue d'ensemble pour la direction SI"
+        ],
+        "en": [
+          "Task tracking per team member and campus",
+          "Intervention scheduling",
+          "Remote multi-country coordination",
+          "Overview dashboard for IT management"
+        ]
+      },
+      "status": {
+        "fr": "Utilisé en production interne",
+        "en": "Used in internal production"
+      },
+      "date": "2019-2020",
+      "client": {
+        "fr": "Institut HEM - Groupe LCI Education",
+        "en": "Institut HEM - LCI Education Group"
+      }
+    },
+    {
+      "id": "hem-python-infra-tools",
+      "title": "Outils Python Infrastructure & Data Center",
+      "category": {
+        "fr": "Automatisation & Infrastructure",
+        "en": "Automation & Infrastructure"
+      },
+      "description": {
+        "fr": "Ensemble de scripts et d'applications de bureau Python créés pour administrer le réseau et le data center de HEM et réduire le temps de réaction en situation de crise.",
+        "en": "Set of Python scripts and desktop applications built to run HEM's network and data center and cut reaction time in crisis situations."
+      },
+      "technologies": [
+        "Python",
+        "Tkinter",
+        "PyQt",
+        "Linux",
+        "Ubiquiti",
+        "Load Balancing"
+      ],
+      "image": "images/projects/hem-python-infra-tools.png",
+      "features": {
+        "fr": [
+          "Supervision et automatisation du data center",
+          "Gestion du load balancer",
+          "Gestion des flux Wi-Fi Ubiquiti multi-campus",
+          "Outils de sécurité informatique et de réponse aux incidents"
+        ],
+        "en": [
+          "Data center monitoring and automation",
+          "Load balancer management",
+          "Multi-campus Ubiquiti Wi-Fi traffic management",
+          "IT security and incident response tools"
+        ]
+      },
+      "status": {
+        "fr": "Utilisé en production interne",
+        "en": "Used in internal production"
+      },
+      "date": "2014-2020",
+      "client": {
+        "fr": "Institut HEM (usage interne)",
+        "en": "Institut HEM (internal use)"
+      }
+    },
+    {
       "id": "assabil-extractor",
       "title": "Assabil ERP Extractor",
       "category": {
