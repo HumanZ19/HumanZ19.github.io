@@ -142,26 +142,34 @@
       "startDate": "2017-01",
       "endDate": "2020-12",
       "summary": {
-        "fr": "Direction du système d'information d'une grande école de management marocaine (6 campus) avec supervision de l'infrastructure réseau et management d'une équipe de 21 collaborateurs.",
-        "en": "Leadership of the information system for a major Moroccan business school (6 campuses) with network infrastructure supervision and management of a 21-person team."
+        "fr": "Direction du système d'information d'une grande école de management (12 campus dans 5 pays : Maroc, Tunisie, Turquie, Espagne, Portugal), supervision de l'infrastructure réseau et du data center, management d'une équipe de 21 collaborateurs.",
+        "en": "Leadership of the information system for a major business school (12 campuses across 5 countries: Morocco, Tunisia, Turkey, Spain, Portugal), network and data center supervision, management of a 21-person team."
       },
       "highlights": {
         "fr": [
           "Migration critique SIHEM → Konosys (budget 1M DH, zéro interruption de service)",
-          "Management de 21 collaborateurs sur 3 zones horaires",
+          "Management de 21 collaborateurs (techniciens et assistants) répartis sur 12 campus : Maroc (7), Tunisie (2), Turquie, Madrid et Lisbonne",
+          "Application Django de gestion d'équipes (2019-2020) : conçue et développée pour piloter à distance l'équipe de 21 personnes pendant la période Covid (tâches, planification, coordination multi-sites)",
+          "Outils Python pour le data center : automatisation de la supervision, gestion du load balancer, administration réseau et gestion des flux Wi-Fi Ubiquiti",
+          "Outillage Python de sécurité informatique et de réponse aux incidents, pour réduire le temps de réaction en situation de crise",
           "Formation de 300+ utilisateurs",
-          "Supervision infrastructure réseau multi-campus (Casablanca, Rabat, Fès, Marrakech, Tanger, Oujda)",
           "Gestion budgets IT et négociation avec la direction générale"
         ],
         "en": [
           "Critical migration SIHEM → Konosys (1M DH budget, zero service interruption)",
-          "Management of 21 collaborators across 3 time zones",
+          "Management of 21 collaborators (technicians and assistants) across 12 campuses: Morocco (7), Tunisia (2), Turkey, Madrid and Lisbon",
+          "Django team management application (2019-2020): designed and built to remotely run the 21-person team during the Covid period (tasks, scheduling, multi-site coordination)",
+          "Python tooling for the data center: monitoring automation, load balancer management, network administration and Ubiquiti Wi-Fi traffic management",
+          "Python security and incident response tooling, reducing reaction time in crisis situations",
           "Training of 300+ users",
-          "Multi-campus network infrastructure supervision (Casablanca, Rabat, Fès, Marrakech, Tanger, Oujda)",
           "IT budget management and executive negotiation"
         ]
       },
       "stack": [
+        "Django",
+        "Python",
+        "Ubiquiti",
+        "Load Balancing",
         "Konosys",
         "Linux",
         "Windows Server",
@@ -188,13 +196,15 @@
           "MedMétiers.ac.ma - Institut Supérieur des Métiers Industriels (Groupe HEM / IFC Banque Mondiale)",
           "HEM.ac.ma Refonte 2015 - Architecture Drupal 7 multilingue, version internationale",
           "ECIS 2020/2021 - Plateforme de gestion de conférences scientifiques internationales",
-          "Economia.ma - Revue académique CESEM, plateforme publications scientifiques"
+          "Economia.ma - Revue académique CESEM, plateforme publications scientifiques",
+          "Applications de bureau Python (Tkinter, PyQt) et scripts d'automatisation pour la gestion réseau, la sécurité informatique et la supervision d'infrastructures (depuis 2014)"
         ],
         "en": [
           "MedMétiers.ac.ma - Higher Institute of Industrial Trades (HEM Group / IFC World Bank)",
           "HEM.ac.ma Redesign 2015 - Multilingual Drupal 7 architecture, international version",
           "ECIS 2020/2021 - International scientific conference management platform",
-          "Economia.ma - CESEM academic journal, scientific publications platform"
+          "Economia.ma - CESEM academic journal, scientific publications platform",
+          "Python desktop applications (Tkinter, PyQt) and automation scripts for network management, IT security and infrastructure monitoring (since 2014)"
         ]
       },
       "stack": [
@@ -205,7 +215,10 @@
         "JavaScript",
         "Bootstrap",
         "SEO",
-        "Responsive Design"
+        "Responsive Design",
+        "Python",
+        "Tkinter",
+        "PyQt"
       ]
     },
     {
@@ -362,6 +375,11 @@
             "icon": "django"
           },
           {
+            "name": "Python Desktop (Tkinter, PyQt)",
+            "level": 80,
+            "icon": "python"
+          },
+          {
             "name": "PHP",
             "level": 88,
             "icon": "php"
@@ -427,7 +445,7 @@
             "icon": "git"
           },
           {
-            "name": "AWS / DigitalOcean",
+            "name": "Azure / AWS / DigitalOcean",
             "level": 78,
             "icon": "cloud"
           },
